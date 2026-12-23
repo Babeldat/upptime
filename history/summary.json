@@ -54,15 +54,15 @@
     "url": "https://sb.babeldat.com",
     "icon": "https://babeldat.com/wp-content/uploads/2024/06/favicon.svg",
     "slug": "sandbox",
-    "status": "down",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.78%",
     "uptimeYear": "99.63%",
     "time": 1304,
-    "timeDay": 1866,
-    "timeWeek": 1218,
+    "timeDay": 1671,
+    "timeWeek": 1225,
     "timeMonth": 1272,
     "timeYear": 1384,
     "dailyMinutesDown": {
@@ -73,7 +73,7 @@
       "2026-07-08": 415,
       "2026-07-09": 350,
       "2026-12-03": 91,
-      "2026-12-23": 0
+      "2026-12-23": 7
     }
   }
 ]
